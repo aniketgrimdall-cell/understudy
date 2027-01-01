@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.env*
+state/
+*.log
+*.zip
+*.webm
+*.mp4
+scratch/

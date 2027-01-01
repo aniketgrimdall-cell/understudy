@@ -1,0 +1,8 @@
+{
+  "name": "Light the cabin",
+  "decorations": ["ribbon"],
+  "steps": [
+    {"button":"Light the cabin","expect":"Welcome home."},
+    {"button":"Make another wish","expect":"A wish for winter."}
+  ]
+}

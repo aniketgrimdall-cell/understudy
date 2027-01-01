@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Snowglobe · VERSION</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 44%,#463266,#1c183b 65%,#14112c);color:#fff2e0;text-align:center;display:grid;place-items:center;min-height:100svh;font-family:system-ui}
+main{width:100%;padding:12px 0;position:relative}svg{width:min(90vw,63vh,550px);max-height:63vh;display:block;margin:auto}
+button{background:#ffddab;border:0;border-radius:100px;color:#332035;font:600 15px system-ui;padding:13px 25px;cursor:pointer}button:hover{background:white}
+p{font:italic clamp(22px,4vh,42px) Georgia,serif;margin:0 0 4px}
+footer{position:relative;width:max-content;margin:10px auto 0}
+.ribbon{display:none;position:absolute;inset:3px -48px;transform:rotate(-6deg);background:#d4422e;border-block:2px dashed #ff9273;line-height:36px;letter-spacing:3px;font:600 12px/36px system-ui}
+.lights{opacity:.12}.lit .lights{opacity:1}#aurora{visibility:hidden}.lit #aurora{visibility:visible}
+.lit .flake{animation:snow 3.3s linear infinite}@keyframes snow{from{transform:translateY(-55px);opacity:0}50%{opacity:1}to{transform:translateY(90px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.lit .flake{animation:none}}
+EXTRA
+</style></head><body>
+<main><p aria-live="polite">A wish for winter.</p>ARTWORK
+<footer><button>Light the cabin</button><span class="ribbon">HAPPY HOLIDAYS</span></footer></main>
+<script>
+const btn=document.querySelector('button')
+btn.onclick=()=>{
+ FAULT
+ const lit=document.body.classList.toggle('lit')
+ document.querySelector('p').textContent=lit?'Welcome home.':'A wish for winter.'
+ btn.textContent=lit?'Make another wish':'Light the cabin'
+}
+</script></body></html>

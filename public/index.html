@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Understudy · Demo insurance</title>
+    <meta
+      name="description"
+      content="Break a snow globe on purpose. Watch a personal agent on Fly Sprites rehearse it in two browsers and keep the audience link working."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand"><img width="34" src="mark.svg" alt="" />Understudy</div>
+        <nav>
+          <button id="how">How it works</button
+          ><a
+            href="https://github.com/aniketgrimdall-cell/understudy"
+            target="_blank"
+            rel="noopener"
+            >Code ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <div class="label red">A PERSONAL DEMO AGENT &nbsp;/&nbsp; FLY SPRITES</div>
+          <h1>Break the build. <em>Keep the show.</em></h1>
+        </div>
+        <p>
+          Give your audience one link. I’ll test each release on desktop and phone before anyone
+          sees it.
+        </p>
+      </section>
+      <div id="error" role="alert" hidden></div>
+      <section class="grid">
+        <article class="stage">
+          <div class="topline">
+            <span class="led"></span>ON STAGE <span id="live"></span
+            ><a target="_blank" id="open" rel="noopener">Open demo ↗</a>
+          </div>
+          <iframe id="preview" title="Live snow globe" sandbox="allow-scripts"></iframe>
+          <div class="links">
+            <div><b>Audience link</b><small id="audience">Connecting…</small></div>
+            <button id="copy">Copy link</button
+            ><button id="qr" aria-label="Show QR code">
+              <svg
+                viewBox="0 0 18 18"
+                width="17"
+                height="17"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M1 1h5v5H1zM12 1h5v5h-5zM1 12h5v5H1zM9 0v9H0m12 0h6m-6 3h4v5h-3m-4-5v6" />
+              </svg>
+            </button>
+          </div>
+        </article>
+        <article class="ticket">
+          <div class="between">
+            <div class="label">BACKSTAGE &nbsp; / &nbsp; SNOWGLOBE</div>
+            <span class="stars">✦ ✦ ✦</span>
+          </div>
+          <h2>Choose a release</h2>
+          <div id="choices" role="group" aria-label="Releases"></div>
+          <button class="primary" id="run" disabled>
+            <span>Run rehearsal</span><span>→</span>
+          </button>
+          <div class="tear"></div>
+          <div id="decision" aria-live="polite"></div>
+        </article>
+      </section>
+      <section id="proof">
+        <div class="between">
+          <h2>Rehearsal report</h2>
+          <span class="label" id="via"></span>
+        </div>
+        <div id="detail"></div>
+        <div id="history"></div>
+      </section>
+      <footer>
+        <span>UNDERSTUDY &nbsp; ✦ &nbsp; HACK-MAS</span
+        ><a href="#" id="save">Save live demo offline ↓</a>
+      </footer>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <div id="modal"></div>
+    </dialog>
+  </body>
+</html>
