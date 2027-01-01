@@ -426,6 +426,31 @@ footer {
   font-size: 14px;
   margin: 6px 0 15px;
 }
+.recall {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.recall img {
+  display: block;
+  max-width: 110px;
+  max-height: 182px;
+  border-radius: 9px;
+  cursor: zoom-in;
+}
+@media (max-width: 520px) {
+  .recall {
+    padding: 16px;
+  }
+  .recall img {
+    max-width: 76px;
+  }
+  .recall b {
+    font-size: 14px;
+  }
+}
 .probes {
   display: flex;
   gap: 6px;
@@ -665,6 +690,57 @@ dialog img {
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
+#modal pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-radius: 12px;
+  background: #211936;
+  color: #fff5df;
+  padding: 16px;
+  font:
+    14px/1.55 Mono,
+    monospace;
+}
+@media (max-width: 560px) {
+  nav a {
+    display: none;
+  }
+  nav {
+    gap: 12px;
+  }
+  #how,
+  #own {
+    font-size: 12px;
+  }
+}
+@media (max-width: 365px) {
+  .brand img {
+    display: none;
+  }
+  #how,
+  #own {
+    font-size: 11px;
+  }
+}
+@media (min-width: 821px) and (max-width: 1080px) {
+  .intro h1 {
+    font-size: 4.35vw;
+  }
+  .intro p {
+    max-width: 26vw;
+  }
+  .topline {
+    letter-spacing: 0;
+    gap: 6px;
+    padding-inline: 16px;
+  }
+  .intro {
+    gap: 6px;
+  }
+  .topline a {
+    font-size: 13px;
+  }
+}
 .proposal button,
 .proposal a {
   text-decoration: underline;
@@ -680,5 +756,177 @@ dialog img {
   }
   .proposal code {
     font-size: 12px;
+  }
+}
+
+/* Keep the controls visible on short laptop screens. */
+#challenge {
+  margin: 14px 1px;
+  color: #574960;
+  font-size: 14px;
+}
+#challenge summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+#widthLabel {
+  float: right;
+  font: 13px Mono;
+  color: var(--red);
+  background: #ffebda;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+#challenge label {
+  display: block;
+  margin: 12px 0;
+  line-height: 1.45;
+}
+#challenge button,
+#reset {
+  color: var(--red);
+  font-weight: 650;
+  font-size: 14px;
+  flex: none;
+}
+#widthControl {
+  min-width: 0;
+  flex: 1;
+  accent-color: #cc451d;
+  cursor: pointer;
+}
+#run {
+  margin-top: 12px;
+}
+#approve {
+  background: #13563e;
+  padding: 12px 20px;
+  border-radius: 9px;
+  text-decoration: none;
+  line-height: 1.2;
+  color: #fff;
+  margin-top: 12px;
+}
+#approve:hover {
+  background: #083f33;
+}
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 18px;
+  text-align: center;
+  font-weight: 600;
+}
+.compare img {
+  width: 100%;
+  object-fit: contain;
+  max-height: 44vh;
+  background: #15122b;
+  border-radius: 10px;
+}
+#detail .devices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#detail .device {
+  width: auto;
+}
+#detail .device button {
+  height: 232px;
+}
+#detail .device b {
+  font-size: 12px;
+}
+dialog:has(.compare) {
+  width: min(640px, 95%);
+}
+@media (min-width: 821px) {
+  .intro {
+    margin: 26px 0 24px;
+  }
+  .bar {
+    height: 62px;
+  }
+  .ticket {
+    padding-block: 21px;
+  }
+  .ticket h2 {
+    margin: 10px 0 14px;
+  }
+  .choice {
+    padding-block: 10px;
+  }
+}
+@media (max-width: 920px) {
+  #detail .devices {
+    grid-template-columns: 1fr 1fr;
+  }
+  #detail .device:first-child {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 600px) {
+  #detail .devices {
+    grid-template-columns: 1fr;
+  }
+  #detail .device:first-child {
+    grid-column: auto;
+  }
+  .proposal a {
+    display: block;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .row :nth-child(even) {
+    text-align: right;
+  }
+  #challenge {
+    font-size: 13px;
+  }
+  #challenge button {
+    font-size: 12px;
+  }
+  .compare img {
+    max-height: 36vh;
+  }
+  #modal p {
+    font-size: 14px;
+  }
+  .brand img {
+    width: 25px;
+  }
+  .links small {
+    max-width: 31vw;
+  }
+  .ticket .between {
+    align-items: center;
+  }
+}
+@media (max-width: 380px) {
+  .topline {
+    font-size: 10px;
+    letter-spacing: 0;
+    gap: 6px;
+  }
+  .topline a {
+    font-size: 12px;
+  }
+  .ticket h2 {
+    font-size: 21px;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  #challenge summary {
+    font-size: 12px;
+  }
+  nav {
+    gap: 10px;
+  }
+  #widthLabel {
+    font-size: 11px;
   }
 }

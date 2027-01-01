@@ -84,6 +84,57 @@ try {
   await click('#qr')
   await page.locator('dialog img').waitFor()
   await snap('qr')
+  await click('#close')
+  await click('[data-id="02"]')
+  await click('#challenge summary')
+  await click('#shuffle')
+  const chosen = Number(await page.inputValue('#widthControl'))
+  assert.notEqual(chosen, 512)
+  await click('#run')
+  await check('Held 02')
+  assert((await page.innerText('#decision')).includes(chosen + 'px'))
+  assert.equal(await page.locator('.device').count(), 3)
+  await click('#decision a')
+  await snap('custom')
+  await click('#approve')
+  await snap('compare')
+  const expectedHash = await page
+    .locator('a[href*="/proposal/"]')
+    .getAttribute('href')
+    .then((s) => s.split('/').pop())
+  await click('#publishRepair')
+  await check('02R is live')
+  await audienceCheck('02R')
+  await click('[data-id="05"]')
+  await click('#run')
+  await check('Held 05')
+  assert.equal(await page.locator('.device .pass').count(), 3)
+  assert.equal(await page.locator('.recall .bad').count(), 1)
+  await click('#decision a')
+  await snap('memory')
+  await audienceCheck('02R')
+  const { createHash } = await import('node:crypto')
+  assert.equal(
+    createHash('sha256')
+      .update(await (await page.request.get(link)).body())
+      .digest('hex'),
+    expectedHash,
+  )
+  await page.reload()
+  await check('02R stays live')
+  await click('[data-id="03"]')
+  await click('#run')
+  await check('02R stays live')
+  await audienceCheck('02R')
+  await click('#reset')
+  await check('01 is live')
+  await audienceCheck('01')
+  assert.equal(await page.locator('#open').getAttribute('href'), link)
+  console.log(
+    'Measured ' +
+      chosen +
+      'px, approved exact digest, reloaded, preserved repair on failure and restored 01',
+  )
   console.log(
     'Passed',
     base,

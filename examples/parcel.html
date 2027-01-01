@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Parcel counter</title>
+<style>
+body{font:18px system-ui;text-align:center;background:#ffefda;color:#2b2544;margin:12vh auto}
+div{position:relative;width:max-content;margin:auto}
+button,.seal{padding:16px 28px;font:600 18px system-ui;border-radius:10px;border:0;color:white;background:#342a53}
+.seal{display:none;position:absolute;inset:0;background:#b64030;place-content:center}
+/* spotlight */
+</style>
+</head>
+<body>
+<h1>Desk supplies</h1><p aria-live="polite">Box empty</p>
+<div><button>Add pencil</button><span class="seal">Free shipping</span></div>
+<script>
+let count=0
+document.querySelector('button').onclick=()=>{
+  count++
+  document.querySelector('p').textContent=count===1?'One pencil packed':count+' pencils packed'
+}
+</script>
+</body>
+</html>

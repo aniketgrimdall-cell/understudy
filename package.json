@@ -1,10 +1,11 @@
 {
   "name": "understudy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Personal release agent for interactive demos on Fly Sprites",
   "scripts": {
     "test": "node --test",
-    "start": "node server.js"
+    "start": "node server.js",
+    "guard": "node tools/rehearse.js --watch"
   },
   "license": "UNLICENSED",
   "type": "module",

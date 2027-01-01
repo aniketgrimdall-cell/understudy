@@ -1,0 +1,1 @@
+{"steps":[{"button":"Add pencil","expect":"One pencil packed"},{"button":"Add pencil","expect":"2 pencils packed"}],"decorations":["seal"]}

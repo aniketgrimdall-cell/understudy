@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:03,514
+What if a bug comes back at just one screen width?
+
+2
+00:00:03,514 --> 00:00:07,061
+I set the ribbon to cover the button up to 627 px.
+
+3
+00:00:07,061 --> 00:00:13,265
+On Fly Sprites, Understudy fetches the build and tries real taps.
+
+4
+00:00:13,265 --> 00:00:16,168
+The phone failed. Desktop and tablet passed.
+
+5
+00:00:16,168 --> 00:00:19,569
+The agent narrowed it down to 627 and 628 px.
+
+6
+00:00:19,569 --> 00:00:22,879
+On a copy, it moved the ribbon and tested the fix.
+
+7
+00:00:22,879 --> 00:00:27,801
+I approve the repair. It gets one more rehearsal.
+
+8
+00:00:27,801 --> 00:00:30,760
+Release 02R now serves the same audience link.
+
+9
+00:00:30,760 --> 00:00:38,574
+Now the bug exists ONLY at 627 px.
+
+10
+00:00:38,574 --> 00:00:41,181
+All three standard checks passed. Would you ship it?
+
+11
+00:00:41,181 --> 00:00:47,043
+Understudy remembered 627 px. That tap failed.
+
+12
+00:00:47,043 --> 00:00:50,048
+The audience still has the working repair. Same link.

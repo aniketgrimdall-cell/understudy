@@ -14,7 +14,9 @@ import {
 test('no promotion for partial checks or a failure', () => {
   const desktop = { width: 1280, ok: true },
     phone = { width: 390, ok: true }
-  assert.equal(promote([desktop, phone]), true)
+  const tablet = { width: 768, ok: true }
+  assert.equal(promote([desktop, phone, tablet]), true)
+  assert.equal(promote([desktop, phone]), false)
   for (const r of [
     [],
     [desktop],
@@ -47,7 +49,7 @@ test('run all curated builds and replay a proposed repair', async () => {
       assert.equal(r.results[1].blocked, 'ribbon')
       assert.equal(r.edge.low, 512)
       assert.equal(r.edge.high, 513)
-      assert.deepEqual(r.repair.widths, [1280, 390, 512, 513])
+      assert.deepEqual(r.repair.widths, [1280, 390, 768, 512, 513])
       const copy = patchCopy(html, r.repair.css)
       assert.equal(hash(copy), r.repair.sha)
       assert.equal((await rehearse('copy', copy)).pass, true)

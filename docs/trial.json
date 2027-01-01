@@ -1,0 +1,113 @@
+[
+  {
+    "candidate": "60a12127d28bf20046b061436fda52ee110285cbf3086703ffcaa1c7f7e1fa0d",
+    "live": "60a12127d28bf20046b061436fda52ee110285cbf3086703ffcaa1c7f7e1fa0d",
+    "pass": true,
+    "standard": [
+      {
+        "width": 1280,
+        "ok": true
+      },
+      {
+        "width": 390,
+        "ok": true
+      },
+      {
+        "width": 768,
+        "ok": true
+      }
+    ],
+    "replays": [],
+    "memory": []
+  },
+  {
+    "candidate": "bb5530de514081cced6b1e4904ed663c0f51df1ce2e625cfd34a194db0b8f766",
+    "live": "60a12127d28bf20046b061436fda52ee110285cbf3086703ffcaa1c7f7e1fa0d",
+    "pass": false,
+    "standard": [
+      {
+        "width": 1280,
+        "ok": true
+      },
+      {
+        "width": 390,
+        "ok": false
+      },
+      {
+        "width": 768,
+        "ok": true
+      }
+    ],
+    "replays": [],
+    "memory": [
+      627,
+      628
+    ]
+  },
+  {
+    "candidate": "08db17d31402774e5144b9693dcd7fc738ede5472556659c908a4bec25ed4649",
+    "live": "60a12127d28bf20046b061436fda52ee110285cbf3086703ffcaa1c7f7e1fa0d",
+    "pass": false,
+    "standard": [
+      {
+        "width": 1280,
+        "ok": true
+      },
+      {
+        "width": 390,
+        "ok": true
+      },
+      {
+        "width": 768,
+        "ok": true
+      }
+    ],
+    "replays": [
+      {
+        "width": 627,
+        "ok": false
+      },
+      {
+        "width": 628,
+        "ok": true
+      }
+    ],
+    "memory": [
+      627,
+      628
+    ]
+  },
+  {
+    "candidate": "fd00194d63f5365e83200e8f8a2f1955d1f022d9356a7df279f228300b2bc5ab",
+    "live": "fd00194d63f5365e83200e8f8a2f1955d1f022d9356a7df279f228300b2bc5ab",
+    "pass": true,
+    "standard": [
+      {
+        "width": 1280,
+        "ok": true
+      },
+      {
+        "width": 390,
+        "ok": true
+      },
+      {
+        "width": 768,
+        "ok": true
+      }
+    ],
+    "replays": [
+      {
+        "width": 627,
+        "ok": true
+      },
+      {
+        "width": 628,
+        "ok": true
+      }
+    ],
+    "memory": [
+      627,
+      628
+    ]
+  }
+]
